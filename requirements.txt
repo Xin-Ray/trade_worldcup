@@ -1,0 +1,17 @@
+# Core numerical / modeling
+numpy>=1.26
+scipy>=1.11
+
+# Testing
+pytest>=8.0
+
+# --- Optional / later phases (uncomment when reaching those phases) ---
+# Exchange + paper trading (Phase 4 live)
+# betfairlightweight>=2.20
+# flumine>=2.0
+# Dashboard (Phase 5)
+# fastapi>=0.110
+# uvicorn>=0.29
+# plotly>=5.20
+# Overround removal helpers (optional, we also ship our own implementation)
+# penaltyblog>=1.0
